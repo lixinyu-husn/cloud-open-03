@@ -1,0 +1,7 @@
+[
+  {
+    "url": "https://api.github.com/repositories?since=11020&per_page=30",
+    "status": "error",
+    "error": "HTTP Error 403: rate limit exceeded"
+  }
+]
