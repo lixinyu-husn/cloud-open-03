@@ -1,0 +1,43 @@
+{
+  "id": "v52r-08",
+  "status": "ok",
+  "started_at": "2026-12-30T04:15:57+00:00",
+  "finished_at": "2026-12-30T04:17:16+00:00",
+  "duration_sec": 78.87,
+  "runner": "github-actions",
+  "runner_os": "posix",
+  "payload": {
+    "type": "python",
+    "keys": [
+      "code"
+    ]
+  },
+  "files": [
+    {
+      "path": "job.py",
+      "bytes": 14008
+    },
+    {
+      "path": "knowledge_wikisource.json",
+      "bytes": 64922
+    },
+    {
+      "path": "news_aljazeera.json",
+      "bytes": 10228
+    },
+    {
+      "path": "software_codeberg.json",
+      "bytes": 383
+    },
+    {
+      "path": "software_opensuse.json",
+      "bytes": 271
+    },
+    {
+      "path": "web_archive_cdx.json",
+      "bytes": 46470
+    }
+  ],
+  "stdout_tail": "DOMAIN knowledge_wikisource 194 \nDOMAIN news_aljazeera 25 \nDOMAIN web_archive_cdx 199 \nDOMAIN software_codeberg 0 HTTP Error 429: Too Many Requests\nDOMAIN software_opensuse 0 HTTP Error 403: Forbidden\n",
+  "exit_code": 0
+}
