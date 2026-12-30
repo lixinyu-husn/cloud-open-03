@@ -1,0 +1,27 @@
+{
+  "id": "v42-sem-20261228T132213Z-042",
+  "status": "ok",
+  "started_at": "2026-12-30T01:52:07+00:00",
+  "finished_at": "2026-12-30T01:52:07+00:00",
+  "duration_sec": 0.04,
+  "runner": "github-actions",
+  "runner_os": "posix",
+  "payload": {
+    "type": "python",
+    "keys": [
+      "code"
+    ]
+  },
+  "files": [
+    {
+      "path": "SEMANTIC_SHARD.json",
+      "bytes": 117070
+    },
+    {
+      "path": "job.py",
+      "bytes": 102284
+    }
+  ],
+  "stdout_tail": "",
+  "exit_code": 0
+}
