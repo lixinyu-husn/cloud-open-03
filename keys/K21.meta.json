@@ -1,0 +1,21 @@
+{
+  "key_id": "K21",
+  "generation": 1,
+  "salt": "ed218cc78eaf43cbbc704baf73ec3166",
+  "owner_name": "mm",
+  "owner_uid": "2baa72b3-e314-4810-934d-13d8248bfd2d",
+  "base_fp": "c7a0eaf87543",
+  "server_repo": "lixinyu-husn/cloud-open-03",
+  "envelope": "keys/K21-gen1.enc",
+  "cron": "20 */2 * * *",
+  "concurrency_group": "eternal-K21",
+  "triad_group": "T07",
+  "triad_role": "C",
+  "peers": [
+    "K19",
+    "K20",
+    "K49",
+    "K50"
+  ],
+  "credential_status": "active"
+}
