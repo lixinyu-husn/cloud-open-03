@@ -1,0 +1,23 @@
+{
+  "id": "v52-47",
+  "status": "failed",
+  "started_at": "2026-12-30T03:32:15+00:00",
+  "finished_at": "2026-12-30T03:32:15+00:00",
+  "duration_sec": 0.07,
+  "runner": "github-actions",
+  "runner_os": "posix",
+  "payload": {
+    "type": "python",
+    "keys": [
+      "code"
+    ]
+  },
+  "files": [
+    {
+      "path": "job.py",
+      "bytes": 10957
+    }
+  ],
+  "stdout_tail": "\n[stderr]\nTraceback (most recent call last):\n  File \"/home/runner/work/cloud-open-03/cloud-open-03/results/v52-47/job.py\", line 199, in <module>\n    SPEC = {\"domain\": \"software_quay\", \"category\": \"software\", \"base\": \"https://quay.io/api/v1/repository?query={q}&limit=100\", \"kind\": \"json_path\", \"path\": \"repositories\", \"regex\": {\"id\": \"name\", \"title\": \"name\", \"summary\": \"description\", \"url\": \"namespace\"}, \"fields\": {}, \"queries\": [\"ai\", \"ml\", \"data\"], \"pages\": 1, \"cloud\": true, \"bot\": false, \"prefix\": \"\", \"opts\": {}, \"note\": \"v51 400，云端重试\"}\n                                                                                                                                                                                                                                                                                                                                         ^^^^\nNameError: name 'true' is not defined. Did you mean: 'True'?\n",
+  "exit_code": 1
+}
