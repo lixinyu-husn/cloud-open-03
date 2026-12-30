@@ -6,7 +6,7 @@
  "repo": "lixinyu-husn/cloud-open-03",
  "status": "alive",
  "source": "cloud",
- "at": "2026-12-29T22:18:08+00:00",
+ "at": "2026-12-30T01:04:49+00:00",
  "runner_os": "ubuntu-latest",
  "triangle_size": 3,
  "guardians_per_project": 60,
@@ -221,55 +221,55 @@
    "kind": "cloud_workflow",
    "repo": "lixinyu-husn/ai-24x7-cloud-loop",
    "healthy": false,
-   "reason": "last_run_failed:failure"
+   "reason": "workflow_missing"
   },
   {
    "id": "CLOUD:wb-triad-a",
    "name": "WB Remote Healer Triad A (24x7 conflict-free)",
    "kind": "cloud_workflow",
    "repo": "lixinyu-husn/ai-24x7-cloud-loop",
-   "healthy": true,
-   "reason": ""
+   "healthy": false,
+   "reason": "workflow_missing"
   },
   {
    "id": "CLOUD:wb-triad-b",
    "name": "WB Remote Healer Triad B (24x7 conflict-free)",
    "kind": "cloud_workflow",
    "repo": "lixinyu-husn/ai-24x7-cloud-loop",
-   "healthy": true,
-   "reason": ""
+   "healthy": false,
+   "reason": "workflow_missing"
   },
   {
    "id": "CLOUD:wb-triad-c",
    "name": "WB Remote Healer Triad C (24x7 conflict-free)",
    "kind": "cloud_workflow",
    "repo": "lixinyu-husn/ai-24x7-cloud-loop",
-   "healthy": true,
-   "reason": ""
+   "healthy": false,
+   "reason": "workflow_missing"
   },
   {
    "id": "CLOUD:wish-video-24x7",
    "name": "Wish Video 24x7 (100 avatars + hourly fuse)",
    "kind": "cloud_workflow",
    "repo": "lixinyu-husn/ai-24x7-cloud-loop",
-   "healthy": true,
-   "reason": ""
+   "healthy": false,
+   "reason": "workflow_missing"
   },
   {
    "id": "CLOUD:wish-video-immortal",
    "name": "Wish Video Immortal Watchdog (15m)",
    "kind": "cloud_workflow",
    "repo": "lixinyu-husn/ai-24x7-cloud-loop",
-   "healthy": true,
-   "reason": ""
+   "healthy": false,
+   "reason": "workflow_missing"
   },
   {
    "id": "CROSS:wb-token-cloud-probe",
    "name": "WB Token 云端永登保活探针",
    "kind": "heartbeat_file",
    "repo": "lixinyu-husn/wb-token-cloud-probe",
-   "healthy": true,
-   "reason": ""
+   "healthy": false,
+   "reason": "heartbeat_stale_or_missing:state/heartbeat.json"
   },
   {
    "id": "LOCAL:qq-cloud-immortal-30layers",
@@ -318,19 +318,53 @@
   {
    "type": "project",
    "id": "CLOUD:wb-remote-healer",
+   "result": "dispatch_failed",
+   "workflow": "wb-remote-healer.yml",
+   "code": 422
+  },
+  {
+   "type": "project",
+   "id": "CLOUD:wb-triad-a",
+   "result": "dispatched",
+   "workflow": "wb-triad-a.yml",
+   "code": 204
+  },
+  {
+   "type": "project",
+   "id": "CLOUD:wb-triad-b",
+   "result": "dispatched",
+   "workflow": "wb-triad-b.yml",
+   "code": 204
+  },
+  {
+   "type": "project",
+   "id": "CLOUD:wb-triad-c",
+   "result": "dispatched",
+   "workflow": "wb-triad-c.yml",
+   "code": 204
+  },
+  {
+   "type": "project",
+   "id": "CLOUD:wish-video-24x7",
+   "result": "dispatched",
+   "workflow": "wish-video-24x7.yml",
+   "code": 204
+  },
+  {
+   "type": "project",
+   "id": "CLOUD:wish-video-immortal",
+   "result": "cooldown"
+  },
+  {
+   "type": "project",
+   "id": "CROSS:wb-token-cloud-probe",
    "result": "cooldown"
   },
   {
    "type": "triad_sibling",
    "target": "B",
    "result": "repaired",
-   "workflow_rebuilt": false
-  },
-  {
-   "type": "triad_sibling",
-   "target": "C",
-   "result": "repaired",
-   "workflow_rebuilt": false
+   "workflow_rebuilt": true
   },
   {
    "type": "triad_sibling",
@@ -358,7 +392,7 @@
    "from": "B03",
    "target": "B08",
    "result": "dispatch_failed",
-   "workflow_rebuilt": false,
+   "workflow_rebuilt": true,
    "code": 404
   },
   {
@@ -366,7 +400,7 @@
    "from": "B03",
    "target": "B09",
    "result": "dispatch_failed",
-   "workflow_rebuilt": false,
+   "workflow_rebuilt": true,
    "code": 404
   },
   {
