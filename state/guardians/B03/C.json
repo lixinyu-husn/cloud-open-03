@@ -6,7 +6,7 @@
  "repo": "lixinyu-husn/cloud-open-03",
  "status": "stage_degraded",
  "source": "cloud",
- "at": "2026-12-31T14:11:07+00:00",
+ "at": "2026-12-31T20:58:18+00:00",
  "runner_os": "ubuntu-latest",
  "triangle_size": 3,
  "guardians_per_project": 60,
@@ -71,10 +71,11 @@
  ],
  "stage_health": {
   "checked": 37,
-  "healthy": 31,
+  "healthy": 30,
   "dead": [
    "CLOUD:always-on-b",
    "CLOUD:always-on-c",
+   "CLOUD:omni-hourly-coupling",
    "CLOUD:wish-video-24x7",
    "CLOUD:wish-video-immortal",
    "CROSS:wb-token-cloud-probe",
@@ -125,7 +126,7 @@
    "kind": "cloud_workflow",
    "repo": "lixinyu-husn/ai-24x7-cloud-loop",
    "healthy": true,
-   "reason": "in_flight:queued"
+   "reason": ""
   },
   {
    "id": "CLOUD:endless-paint",
@@ -141,7 +142,7 @@
    "kind": "cloud_workflow",
    "repo": "lixinyu-husn/ai-24x7-cloud-loop",
    "healthy": true,
-   "reason": "in_flight:pending"
+   "reason": ""
   },
   {
    "id": "CLOUD:omni-ask-evolve",
@@ -157,7 +158,7 @@
    "kind": "cloud_workflow",
    "repo": "lixinyu-husn/ai-24x7-cloud-loop",
    "healthy": true,
-   "reason": "in_flight:queued"
+   "reason": ""
   },
   {
    "id": "CLOUD:omni-cloud-compute-hunter",
@@ -165,7 +166,7 @@
    "kind": "cloud_workflow",
    "repo": "lixinyu-husn/ai-24x7-cloud-loop",
    "healthy": true,
-   "reason": "in_flight:queued"
+   "reason": ""
   },
   {
    "id": "CLOUD:omni-deep-armor-swarm-100",
@@ -181,7 +182,7 @@
    "kind": "cloud_workflow",
    "repo": "lixinyu-husn/ai-24x7-cloud-loop",
    "healthy": true,
-   "reason": "in_flight:pending"
+   "reason": ""
   },
   {
    "id": "CLOUD:omni-efficiency-swarm-1000",
@@ -189,15 +190,15 @@
    "kind": "cloud_workflow",
    "repo": "lixinyu-husn/ai-24x7-cloud-loop",
    "healthy": true,
-   "reason": "in_flight:queued"
+   "reason": ""
   },
   {
    "id": "CLOUD:omni-hourly-coupling",
    "name": "AI 24x7 Omni Hourly Coupling & Recursive 100M Replacement (1H)",
    "kind": "cloud_workflow",
    "repo": "lixinyu-husn/ai-24x7-cloud-loop",
-   "healthy": true,
-   "reason": ""
+   "healthy": false,
+   "reason": "last_run_failed:failure"
   },
   {
    "id": "CLOUD:omni-relay-key-harvester",
@@ -213,7 +214,7 @@
    "kind": "cloud_workflow",
    "repo": "lixinyu-husn/ai-24x7-cloud-loop",
    "healthy": true,
-   "reason": "in_flight:queued"
+   "reason": ""
   },
   {
    "id": "CLOUD:omni-web-video-sweep-v46",
@@ -221,7 +222,7 @@
    "kind": "cloud_workflow",
    "repo": "lixinyu-husn/ai-24x7-cloud-loop",
    "healthy": true,
-   "reason": "in_flight:queued"
+   "reason": ""
   },
   {
    "id": "CLOUD:overnight-watchdog",
@@ -237,7 +238,7 @@
    "kind": "cloud_workflow",
    "repo": "lixinyu-husn/ai-24x7-cloud-loop",
    "healthy": true,
-   "reason": "in_flight:pending"
+   "reason": ""
   },
   {
    "id": "CLOUD:triad-keepalive-b",
@@ -253,7 +254,7 @@
    "kind": "cloud_workflow",
    "repo": "lixinyu-husn/ai-24x7-cloud-loop",
    "healthy": true,
-   "reason": "in_flight:in_progress"
+   "reason": ""
   },
   {
    "id": "CLOUD:wb-remote-healer",
@@ -277,7 +278,7 @@
    "kind": "cloud_workflow",
    "repo": "lixinyu-husn/ai-24x7-cloud-loop",
    "healthy": true,
-   "reason": "in_flight:pending"
+   "reason": ""
   },
   {
    "id": "CLOUD:wb-triad-c",
@@ -285,7 +286,7 @@
    "kind": "cloud_workflow",
    "repo": "lixinyu-husn/ai-24x7-cloud-loop",
    "healthy": true,
-   "reason": "in_flight:pending"
+   "reason": ""
   },
   {
    "id": "CLOUD:wish-video-24x7",
@@ -357,7 +358,7 @@
    "kind": "cloud_workflow",
    "repo": "lixinyu-husn/ai-24x7-cloud-loop",
    "healthy": true,
-   "reason": "in_flight:in_progress"
+   "reason": ""
   },
   {
    "id": "CLOUD:cloud-qq-login",
@@ -417,6 +418,13 @@
    "id": "CLOUD:always-on-c",
    "result": "dispatch_failed",
    "workflow": "always-on-c.yml",
+   "code": 403
+  },
+  {
+   "type": "project",
+   "id": "CLOUD:omni-hourly-coupling",
+   "result": "dispatch_failed",
+   "workflow": "omni-hourly-coupling.yml",
    "code": 403
   },
   {
